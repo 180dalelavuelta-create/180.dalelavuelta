@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>180° Dale la vuelta · La tienda se mudó</title>
+<script>
+// La tienda se mudó a Netlify. Este repo queda solo para redirigir los links viejos
+// (publicidades, bio, WhatsApp) conservando la ruta, los parámetros y el ancla.
+(function () {
+  var NUEVA = "https://180dalelavuelta.netlify.app";
+  var ruta = location.pathname.replace(/^\/180\.dalelavuelta(?=\/|$)/i, "").replace(/\/index\.html$/i, "/");
+  if (ruta === "") ruta = "/";
+  location.replace(NUEVA + ruta + location.search + location.hash);
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=https://180dalelavuelta.netlify.app/">
+<link rel="canonical" href="https://180dalelavuelta.netlify.app/">
+<meta name="robots" content="noindex">
+<meta name="description" content="Milanesas a tu puerta. Fábrica de milanesas en Río Ceballos, Córdoba. Armá tu pedido y envialo por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="180° Dale la vuelta · Milanesas a tu puerta">
+<meta property="og:description" content="Elegí tus milanesas, armá tu pedido y recibilo en casa. Envío gratis en nuestra zona de reparto.">
+<meta property="og:url" content="https://180dalelavuelta.netlify.app/">
+<meta property="og:image" content="https://180dalelavuelta-create.github.io/180.dalelavuelta/img/compartir.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Logo de 180° Dale la vuelta">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="https://180dalelavuelta-create.github.io/180.dalelavuelta/img/icono.png">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fff; color: #141210;
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; padding: 16px; box-sizing: border-box; }
+  img { width: 120px; height: auto; }
+  a { color: #9c5418; font-weight: 700; }
+</style>
+</head>
+<body>
+  <main>
+    <img src="https://180dalelavuelta-create.github.io/180.dalelavuelta/img/logo.png" alt="180° Dale la vuelta">
+    <p>La tienda se mudó. Te estamos llevando…</p>
+    <p><a href="https://180dalelavuelta.netlify.app/">Ir a la tienda</a></p>
+  </main>
+</body>
+</html>
